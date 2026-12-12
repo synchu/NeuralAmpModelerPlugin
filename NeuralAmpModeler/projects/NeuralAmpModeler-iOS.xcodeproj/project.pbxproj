@@ -114,7 +114,7 @@
 		31FD5B1315BC45E1B3C20ACB /* linear.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 29359762B45E4CDDB23404F1 /* linear.cpp */; };
 		CC4243DB2757480D800644EB /* sequential.cpp in Sources */ = {isa = PBXBuildFile; fileRef = A87B074B55C04827841ACE4D /* sequential.cpp */; };
 		162B9028129C435DB1AE3CE9 /* wav.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 66809DC55B3E40FCBA619125 /* wav.cpp */; };
-		74CC1E99B810450A85D0838B /* wavenet/a2_fast.cpp in Sources */ = {isa = PBXBuildFile; fileRef = F7F96369B9C44C2ABE4BE981 /* wavenet/a2_fast.cpp */; };
+		74CC1E99B810450A85D0838B /* standard/a2/model.cpp in Sources */ = {isa = PBXBuildFile; fileRef = F7F96369B9C44C2ABE4BE981 /* standard/a2/model.cpp */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -398,8 +398,8 @@
 		86FC136022C449EF861465B2 /* sequential.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = sequential.h; sourceTree = "<group>"; };
 		66809DC55B3E40FCBA619125 /* wav.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = wav.cpp; sourceTree = "<group>"; };
 		3290B6272BED44E3BF5F903F /* wav.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = wav.h; sourceTree = "<group>"; };
-		F7F96369B9C44C2ABE4BE981 /* wavenet/a2_fast.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = wavenet/a2_fast.cpp; sourceTree = "<group>"; };
-		E9E4A9C1F4104636B43C53E1 /* wavenet/a2_fast.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = wavenet/a2_fast.h; sourceTree = "<group>"; };
+		F7F96369B9C44C2ABE4BE981 /* standard/a2/model.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = standard/a2/model.cpp; sourceTree = "<group>"; };
+		E9E4A9C1F4104636B43C53E1 /* standard/a2/model.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = standard/a2/model.h; sourceTree = "<group>"; };
 		293676B55D6D41BA8198E25C /* wavenet/model.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = wavenet/model.h; sourceTree = "<group>"; };
 		42304479554D4F0B96B0A103 /* wavenet/slimmable.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = wavenet/slimmable.h; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -706,8 +706,8 @@
 				86FC136022C449EF861465B2 /* sequential.h */,
 				66809DC55B3E40FCBA619125 /* wav.cpp */,
 				3290B6272BED44E3BF5F903F /* wav.h */,
-				F7F96369B9C44C2ABE4BE981 /* wavenet/a2_fast.cpp */,
-				E9E4A9C1F4104636B43C53E1 /* wavenet/a2_fast.h */,
+				F7F96369B9C44C2ABE4BE981 /* standard/a2/model.cpp */,
+				E9E4A9C1F4104636B43C53E1 /* standard/a2/model.h */,
 				293676B55D6D41BA8198E25C /* wavenet/model.h */,
 				42304479554D4F0B96B0A103 /* wavenet/slimmable.h */,
 				4FBDC94A29FFF143004FF203 /* activations.cpp */,
@@ -1155,7 +1155,7 @@
 				31FD5B1315BC45E1B3C20ACB /* linear.cpp in Sources */,
 				CC4243DB2757480D800644EB /* sequential.cpp in Sources */,
 				162B9028129C435DB1AE3CE9 /* wav.cpp in Sources */,
-				74CC1E99B810450A85D0838B /* wavenet/a2_fast.cpp in Sources */,
+				74CC1E99B810450A85D0838B /* standard/a2/model.cpp in Sources */,
 				4FBDC95F29FFF143004FF203 /* lstm.cpp in Sources */,
 				4FC6983D293BA5C40076EC33 /* IPlugAUAudioUnit.mm in Sources */,
 				4FC6983E293BA5C40076EC33 /* IPlugAUv3.mm in Sources */,

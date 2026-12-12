@@ -439,7 +439,9 @@
     <ClCompile Include="..\..\NeuralAmpModelerCore\NAM\util.cpp" />
     <ClCompile Include="..\..\NeuralAmpModelerCore\NAM\container.cpp" />
     <ClCompile Include="..\..\NeuralAmpModelerCore\NAM\wavenet\model.cpp" />
-    <ClCompile Include="..\..\NeuralAmpModelerCore\NAM\wavenet\a2_fast.cpp" />
+    <ClCompile Include="..\..\NeuralAmpModelerCore\NAM\standard\a2\model.cpp">
+      <ObjectFileName>$(IntDir)nam_standard_a2_model.obj</ObjectFileName>
+    </ClCompile>
     <ClCompile Include="..\..\NeuralAmpModelerCore\NAM\wavenet\slimmable.cpp" />
     <ClCompile Include="..\ToneStack.cpp" />
   </ItemGroup>
@@ -556,7 +558,7 @@
     <ClInclude Include="..\..\NeuralAmpModelerCore\NAM\version.h" />
     <ClInclude Include="..\..\NeuralAmpModelerCore\NAM\slimmable.h" />
     <ClInclude Include="..\..\NeuralAmpModelerCore\NAM\wavenet\model.h" />
-    <ClInclude Include="..\..\NeuralAmpModelerCore\NAM\wavenet\a2_fast.h" />
+    <ClInclude Include="..\..\NeuralAmpModelerCore\NAM\standard\a2\model.h" />
     <ClInclude Include="..\resources\resource.h" />
     <ClInclude Include="..\ToneStack.h" />
   </ItemGroup>

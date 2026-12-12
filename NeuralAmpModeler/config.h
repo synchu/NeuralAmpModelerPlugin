@@ -1,7 +1,7 @@
 #define PLUG_NAME "NeuralAmpModelerAVX"
 #define PLUG_MFR "synchu"
-#define PLUG_VERSION_HEX 0x00000800
-#define PLUG_VERSION_STR "0.8.0avx"
+#define PLUG_VERSION_HEX 0x00000802
+#define PLUG_VERSION_STR "0.8.2avx"
 #define PLUG_UNIQUE_ID 'NmAx'
 #define PLUG_MFR_ID 'SyNc'
 #define PLUG_URL_STR "https://github.com/sdatkinson/NeuralAmpModelerPlugin"
