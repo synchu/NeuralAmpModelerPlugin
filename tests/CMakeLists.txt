@@ -8,7 +8,7 @@ set(CORE_ROOT "${PLUGIN_ROOT}/NeuralAmpModelerCore")
 file(GLOB CORE_SOURCES CONFIGURE_DEPENDS "${CORE_ROOT}/NAM/*.cpp" "${CORE_ROOT}/NAM/wavenet/*.cpp")
 
 # Keep every model architecture's static registry entry, even when tests use only get_dsp().
-add_library(test_core OBJECT ${CORE_SOURCES})
+add_library(test_core OBJECT ${CORE_SOURCES} "${CORE_ROOT}/NAM/standard/a2/model.cpp")
 target_compile_features(test_core PUBLIC cxx_std_20)
 target_compile_definitions(test_core PUBLIC NAM_ENABLE_A2_FAST NOMINMAX)
 target_include_directories(test_core PUBLIC
